@@ -1,39 +1,35 @@
 # San Pasht
-
 **MCS @ UC Irvine** · BS Mathematics · Embedded & Systems Engineer
 
-I build things close to the metal — audio engines, firmware, and language tools. I care about correctness, performance, and the gap between theory and implementation.
+I build things close to the metal: audio engines, firmware, and language tools. I care about correctness, performance, and the gap between theory and implementation.
 
 ---
 
 ## Projects
 
-### [SIME — Spatial Immersive Music Engine](https://github.com/sanpasht/SIME)
+### [SIME, Spatial Immersive Music Engine](https://github.com/sanpasht/SIME)
 Real-time 3D spatial audio engine built with C++, OpenGL, and JUCE. Implements binaural rendering, dynamic HRTF-based spatialization, and a custom OpenGL visualizer. Presented at the UCI ICS EXPO 2026.
 
 ### STM32 Air Guitar
 Gesture-to-MIDI instrument on an STM32 microcontroller. Combines IMU sensor fusion, real-time DSP, and MIDI output to turn hand movements into playable guitar chords.
 
-### LangTree
-A linguistic analysis tool that records live speech and generates parse trees to analyze syntactic structure. Built to make formal linguistics accessible and visual.
-
-### Parking Algorithm — Research Paper
+### Parking Algorithm, Research Paper
 Formalizing an optimal stopping model for parking search on a two-way street, incorporating U-turn decisions and probabilistic space availability. Bridges applied probability and algorithm design.
 
 ---
 
 ## Background
 
-- **Math-first** — my BS in Mathematics shapes how I think about systems, algorithms, and proofs-of-correctness
-- **Research interests** — compressed/succinct data structures, optimal stopping, parallel & distributed computing
-- **Stack** — C, C++, OpenGL, JUCE, Python, STM32, FreeRTOS, POSIX, OpenMPI
-- **Outside the terminal** — training BJJ and Muay Thai, reading seriously (currently working through *Paradise Lost*), and occasional deep dives into Heidegger, Ibn Arabi, and Islamic philosophy
+- **Math-first**: my BS in Mathematics shapes how I think about systems, algorithms, and proofs-of-correctness
+- **Research interests**: compressed/succinct data structures, optimal stopping, parallel & distributed computing
+- **Stack**: C, C++, OpenGL, JUCE, Python, STM32, FreeRTOS, POSIX, OpenMPI
+- **Outside the terminal**: training BJJ and Muay Thai, reading seriously (currently working through *Paradise Lost*), and occasional deep dives into Heidegger
 
 ---
 
 ## Currently
 
-- MCS at UCI — Parallel & Distributed Computing, Systems, Algorithms
+- MCS at UCI, Parallel & Distributed Computing, Systems, Algorithms
 - Researching parking/search optimization (optimal stopping on two-way streets)
 - Open to **embedded/firmware** and **systems SWE** roles
 
