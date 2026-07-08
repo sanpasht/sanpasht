@@ -10,7 +10,7 @@ I build things close to the metal: audio engines, firmware, and language tools. 
 ### [SIME, Spatial Immersive Music Engine](https://github.com/sanpasht/SIME)
 Real-time 3D spatial audio engine built with C++, OpenGL, and JUCE. Implements binaural rendering, dynamic HRTF-based spatialization, and a custom OpenGL visualizer. Presented at the UCI ICS EXPO 2026.
 
-### STM32 Air Guitar
+### [STM32 Air Guitar](https://github.com/sanpasht/stm32AirGuitar)
 Gesture-to-MIDI instrument on an STM32 microcontroller. Combines IMU sensor fusion, real-time DSP, and MIDI output to turn hand movements into playable guitar chords.
 
 ### Parking Algorithm, Research Paper
