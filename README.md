@@ -1,4 +1,4 @@
-# San Pasht
+# San P.
 **MCS @ UC Irvine** · BS Mathematics · Embedded & Systems Engineer
 
 I build things close to the metal: audio engines, firmware, and language tools. I care about correctness, performance, and the gap between theory and implementation.
